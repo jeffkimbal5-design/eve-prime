@@ -1,0 +1,25 @@
+{
+  "name": "eve-prime",
+  "version": "1.0.0",
+  "description": "EVE_1 Prime - Agentic Revolutionary AI with KGR Lattice",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Build completed - static files ready'",
+    "lint": "echo 'No linting configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "eve-prime",
+    "kgr",
+    "ai",
+    "vercel"
+  ],
+  "author": "Jeffrey L. Kimbal",
+  "license": "ISC"
+}
